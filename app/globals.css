@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 40% 98%;
+    --foreground: 222.2 84% 4.9%;
+    --card: 0 0% 100%;
+    --card-foreground: 222.2 84% 4.9%;
+    --primary: 262.1 83.3% 57.8%;
+    --primary-foreground: 210 40% 98%;
+    --border: 214.3 31.8% 91.4%;
+  }
+}
+
+body {
+  @apply bg-slate-50 text-slate-900 font-sans antialiased min-h-screen selection:bg-purple-600 selection:text-white;
+  background-color: #F8FAFC;
+}
+
+/* SaaS Soft Purple Card & Panel Utilities */
+.glass-panel {
+  @apply bg-white border border-slate-200 shadow-sm rounded-xl transition-all duration-300 hover:shadow-md;
+}
+
+.glass-card {
+  @apply bg-white border border-slate-200 shadow-sm hover:border-purple-300 hover:shadow-md transition-all duration-300 rounded-xl;
+}
+
+.glass-input {
+  @apply bg-white border border-slate-200 focus:border-purple-600 rounded-lg text-slate-900 placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-purple-500/20 px-3.5 py-2 text-sm transition-all;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F1F5F9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #7C3AED;
+}
+
